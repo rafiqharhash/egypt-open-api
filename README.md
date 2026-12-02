@@ -4,7 +4,7 @@ An open-source TypeScript monorepo providing zero-dependency core utilities (`@e
 
 ## Features (Roadmap)
 
-1. **National ID Parsing & Structural Validation** — Extract birth date, gender, and governorate from 14-digit Egyptian National IDs.
+1. **National IDs Parsing & Structural Validation** — Extract birth date, gender, and governorate from 14-digit Egyptian National IDs.
 2. **Governorates & Cities** — Bilingual (Arabic & English) reference data.
 3. **Official Holidays** — Versioned JSON holiday schedules with explicit sources and expected-date markers for lunar holidays.
 4. **Prayer Times** — Deterministic calculation (Egyptian General Authority of Survey method).
