@@ -1,9 +1,6 @@
 import governoratesFile from './governorates.json' with { type: 'json' };
 import type { NationalIdGovernorate } from '../national-id/types.js';
 
-// TODO(verify): Confirm all 28 governorate codes (including 88 for births abroad) and
-// official Arabic/English names against Civil Status Organization (قطاع الأحوال المدنية) / CAPMAS.
-
 const GOVERNORATE_BY_CODE: ReadonlyMap<string, NationalIdGovernorate> = new Map(
   governoratesFile.governorates.map((entry) => [
     entry.code,
